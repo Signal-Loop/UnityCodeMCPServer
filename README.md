@@ -1,5 +1,7 @@
 # Unity Code MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-signal-loop-unitycodemcpserver-eec8878d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-signal-loop-unitycodemcpserver-eec8878d)
+
 ### Search the live Unity project
 Inspect active scenes, components, assets, console output, settings, Play Mode state, and runtime values from an MCP client.
 ### Execute directly inside the Editor
